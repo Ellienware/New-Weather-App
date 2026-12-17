@@ -1,0 +1,36 @@
+# Tool configuration only: the app is run with `python main.py` (see README).
+
+[tool.ruff]
+target-version = "py310"   # code uses `X | Y` types; 3.10 is the oldest supported
+line-length = 110
+
+[tool.ruff.lint]
+select = [
+    "E", "W",   # pycodestyle
+    "F",        # pyflakes (unused imports/names, undefined names)
+    "I",        # import order
+    "B",        # bugbear (likely bugs)
+    "UP",       # modern syntax for the target version
+]
+
+[tool.ruff.lint.isort]
+known-first-party = ["weather_dashboard", "fixtures"]
+
+# ---- `flet build` (packaged apps): location permission -------------------------------
+# Only what "Use my current location" needs: approximate location, while the app is
+# open. No precise or background location is requested.
+[tool.flet.android.permission]
+"android.permission.ACCESS_COARSE_LOCATION" = true
+
+[tool.flet.android.feature]
+"android.hardware.location.network" = false
+"android.hardware.location.gps" = false
+
+[tool.flet.ios.info]
+NSLocationWhenInUseUsageDescription = "Your location is used, when you ask, to show the weather where you are. It is rounded to about 1 km and never saved."
+
+[tool.flet.macos.info]
+NSLocationUsageDescription = "Your location is used, when you ask, to show the weather where you are. It is rounded to about 1 km and never saved."
+
+[tool.flet.macos.entitlement]
+"com.apple.security.personal-information.location" = true

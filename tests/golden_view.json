@@ -1,0 +1,214 @@
+{
+ "city": "Durban, South Africa",
+ "temp": "22°C",
+ "description": "Partly cloudy",
+ "icon": "CLOUD",
+ "feels_like": "24°C",
+ "humidity": "70%",
+ "wind": "12.3 km/h",
+ "pressure": "1015 hPa",
+ "rain_chance": "10%",
+ "uv_index": "10",
+ "sunrise": "04:55",
+ "sunset": "18:40",
+ "today_min": "15°",
+ "today_max": "24°",
+ "hourly": [
+  {
+   "time": "Now",
+   "temp": "20°",
+   "icon": "WB_SUNNY",
+   "rain": "10%"
+  },
+  {
+   "time": "11:00",
+   "temp": "21°",
+   "icon": "WB_SUNNY",
+   "rain": "11%"
+  },
+  {
+   "time": "12:00",
+   "temp": "22°",
+   "icon": "WB_SUNNY",
+   "rain": "12%"
+  },
+  {
+   "time": "13:00",
+   "temp": "23°",
+   "icon": "WB_SUNNY",
+   "rain": "13%"
+  },
+  {
+   "time": "14:00",
+   "temp": "24°",
+   "icon": "WB_SUNNY",
+   "rain": "14%"
+  },
+  {
+   "time": "15:00",
+   "temp": "25°",
+   "icon": "WB_SUNNY",
+   "rain": "15%"
+  },
+  {
+   "time": "16:00",
+   "temp": "26°",
+   "icon": "WB_SUNNY",
+   "rain": "16%"
+  },
+  {
+   "time": "17:00",
+   "temp": "27°",
+   "icon": "WB_SUNNY",
+   "rain": "17%"
+  },
+  {
+   "time": "18:00",
+   "temp": "28°",
+   "icon": "WB_SUNNY",
+   "rain": "18%"
+  },
+  {
+   "time": "19:00",
+   "temp": "29°",
+   "icon": "WB_SUNNY",
+   "rain": "19%"
+  },
+  {
+   "time": "20:00",
+   "temp": "30°",
+   "icon": "WB_SUNNY",
+   "rain": "20%"
+  },
+  {
+   "time": "21:00",
+   "temp": "31°",
+   "icon": "WB_SUNNY",
+   "rain": "21%"
+  },
+  {
+   "time": "22:00",
+   "temp": "32°",
+   "icon": "WB_SUNNY",
+   "rain": "22%"
+  },
+  {
+   "time": "23:00",
+   "temp": "33°",
+   "icon": "WB_SUNNY",
+   "rain": "23%"
+  },
+  {
+   "time": "00:00",
+   "temp": "34°",
+   "icon": "WB_SUNNY",
+   "rain": "24%"
+  },
+  {
+   "time": "01:00",
+   "temp": "35°",
+   "icon": "WB_SUNNY",
+   "rain": "25%"
+  },
+  {
+   "time": "02:00",
+   "temp": "36°",
+   "icon": "WB_SUNNY",
+   "rain": "26%"
+  },
+  {
+   "time": "03:00",
+   "temp": "37°",
+   "icon": "WB_SUNNY",
+   "rain": "27%"
+  },
+  {
+   "time": "04:00",
+   "temp": "38°",
+   "icon": "WB_SUNNY",
+   "rain": "28%"
+  },
+  {
+   "time": "05:00",
+   "temp": "39°",
+   "icon": "WB_SUNNY",
+   "rain": "29%"
+  },
+  {
+   "time": "06:00",
+   "temp": "40°",
+   "icon": "WB_SUNNY",
+   "rain": "30%"
+  },
+  {
+   "time": "07:00",
+   "temp": "41°",
+   "icon": "WB_SUNNY",
+   "rain": "31%"
+  },
+  {
+   "time": "08:00",
+   "temp": "42°",
+   "icon": "WB_SUNNY",
+   "rain": "32%"
+  },
+  {
+   "time": "09:00",
+   "temp": "43°",
+   "icon": "WB_SUNNY",
+   "rain": "33%"
+  }
+ ],
+ "daily": [
+  {
+   "day": "Today",
+   "icon": "WB_SUNNY",
+   "min": "15°",
+   "max": "24°",
+   "rain": "10%",
+   "sunrise": "04:55",
+   "sunset": "18:40",
+   "uv": "10"
+  },
+  {
+   "day": "Mon",
+   "icon": "CLOUD",
+   "min": "14°",
+   "max": "22°",
+   "rain": "30%",
+   "sunrise": "04:55",
+   "sunset": "18:40",
+   "uv": "7"
+  },
+  {
+   "day": "Tue",
+   "icon": "UMBRELLA",
+   "min": "12°",
+   "max": "20°",
+   "rain": "80%",
+   "sunrise": "04:56",
+   "sunset": "18:41",
+   "uv": "3"
+  },
+  {
+   "day": "Wed",
+   "icon": "AC_UNIT",
+   "min": "-1°",
+   "max": "5°",
+   "rain": "60%",
+   "sunrise": "04:56",
+   "sunset": "18:41",
+   "uv": "1"
+  },
+  {
+   "day": "Thu",
+   "icon": "BOLT",
+   "min": "11°",
+   "max": "18°",
+   "rain": "90%",
+   "sunrise": "04:56",
+   "sunset": "18:41",
+   "uv": "4"
+  }
+ ]
+}
